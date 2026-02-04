@@ -365,7 +365,7 @@ EVAL_CONFIG['stability_samples'] = 3
 
 ## Contact
 
-For questions or issues, please open a GitHub issue or contact [your email].
+For questions or issues, please open a GitHub issue.
 
 ## Acknowledgments
 
