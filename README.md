@@ -326,18 +326,6 @@ DATA_CONFIG = {
 torch.cuda.empty_cache()
 ```
 
-## Citation
-
-If you use this pipeline in your research, please cite:
-
-```bibtex
-@software{xai_chestxray_pipeline,
-  title={XAI Evaluation Pipeline for Chest X-Ray Models},
-  author={Your Name},
-  year={2024},
-  url={https://github.com/yourusername/xai-pipeline}
-}
-```
 
 ## License
 
